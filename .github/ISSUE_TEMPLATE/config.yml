@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability
+    url: https://github.com/hardikkanajariya-in/smart-fake-filler/blob/main/SECURITY.md
+    about: Please report security issues privately via email — do not open a public issue.
+  - name: Contact Maintainer
+    url: https://hardikkanajariya.in
+    about: Visit hardikkanajariya.in or email contact@hardikkanajariya.in
